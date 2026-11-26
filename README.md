@@ -127,11 +127,3 @@ rag-sync-system/
 ## Note
 
 Workflow logic, JavaScript deduplication code, and credentials are kept private. This repository covers architecture and design decisions only.
-
----
-
-## Contact
-
-- fares.amr@gmail.com
-- linkedin.com/in/fares-amr
-- github.com/fares-amr
